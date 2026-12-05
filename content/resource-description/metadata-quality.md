@@ -1,5 +1,6 @@
 ---
 title: Metadata Quality
+date: 2026-12-05
 ---
 # Metadata Quality
 

@@ -1,3 +1,7 @@
+---
+title: Wikipedia Organizing System Analysis
+date: 2026-12-05
+---
 # Analyzing Wikipedia's Organizing System
 
 *Name:* Qais Altamimi

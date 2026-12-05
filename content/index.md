@@ -1,50 +1,52 @@
 ---
 title: Qais Altamimi's Information Organization Knowledge Base
+date: 2026-12-05
 ---
+
+# Information Organization Knowledge Base
+
 ## Welcome
 
-Welcome to my knowledge base for CMPA 3302. Here, I will organize my notes and examples about how information is collected, described, and organized so it is easier to find and use.
+How can a collection become easier to understand and use? This knowledge base explains how to select, describe, classify, and find information.
 
-## Main Categories
+Created by Qais Altamimi for CMPA 3302, it connects organizing principles with practical examples involving soccer photographs and digital resources.
 
-- [[organization-basics/index|Information Organization Basics]]
-- [[collecting-information/index|Collecting Information]]
-- [[resource-description/index|Resource Description and Metadata]]
-- [[categories-and-classification/index|Categories and Classification]]
-- [[search-and-retrieval/index|Search and Retrieval]]
+## Explore the Main Sections
 
-## Editing pages
+| Section | What you will learn |
+| --- | --- |
+| [[organization-basics/index|Information Organization Basics]] | Understand resources, collections, organizing principles, and user needs |
+| [[collecting-information/index|Collecting Information]] | Select resources, evaluate sources, record their origins, and maintain a collection |
+| [[resource-description/index|Resource Description and Metadata]] | Write titles, choose keywords, describe images, and check metadata quality |
+| [[categories-and-classification/index|Categories and Classification]] | Create useful categories, build hierarchies, and compare folders, tags, and facets |
+| [[search-and-retrieval/index|Search and Retrieval]] | Choose search terms, design navigation, and test whether information can be found |
 
-You can edit this index page by opening the `content/index.md` file (found in the `content/` folder) in a Markdown-specific app or any text editor. 
+Each section overview introduces its topic and links to the individual guides.
 
-For many people, editing Markdown files with user-friendly interfaces, linking, themes, and 
+## Where Should I Start?
 
-### Obsidian (free)
+- *New to information organization?* Begin with [[organization-basics/what-is-information-organization|What Is Information Organization?]]
+- *Building a collection?* Start with [[collecting-information/selecting-resources|Selecting Resources]].
+- *Describing a photograph?* Explore [[resource-description/describing-images|Describing Images]].
+- *Choosing categories?* Read [[categories-and-classification/creating-useful-categories|Creating Useful Categories]].
+- *Improving access to information?* Try [[search-and-retrieval/testing-findability|Testing Findability]].
 
-Using [Obsidian](https://obsidian.md/) is recommended for writing/editing/creating Markdown files and building your knowledge base. It's free, has a user-friendly Markdown editing interface, and supports a variety of customizations and plugins. Obsidian's default theme and settings are recommended for beginners.
+## Follow a Practical Example
 
-Link: [https://obsidian.md/](https://obsidian.md/)
+A soccer photograph can be selected for a collection, evaluated for its source information, described using metadata, assigned to useful categories, and found through search or browsing.
 
-### Visual Studio Code (free)
+Follow this example through [[resource-description/metadata-basics|Metadata Basics]], which includes a photograph and an embedded guide about metadata.
 
-Visual Studio Code (vscode) is a popular free and open source code editor.
+The examples distinguish visible details from information that requires verification. Unknown dates, locations, or identities should not be guessed.
 
-Installing the [Markdown All in One](https://github.com/yzhang-gh/vscode-markdown) extension is highly recommended for vscode: it adds helpful Markdown features in addition to the built-in vscode Markdown support.
+## About and Sources
 
-Link: [https://code.visualstudio.com/](https://code.visualstudio.com/)
+- [[about|About This Knowledge Base]] explains the site's purpose and audience.
+- [[references|References]] lists external sources and links back to the guides that use them.
+- [[org-system-analysis|Organizing System Analysis]] presents an earlier course analysis of Wikipedia.
 
-### iA Writer (paid)
+## Using This Site
 
-iA Writer is a professional tool for writing documents using Markdown. It is a popular choice for serious writers wanting a distraction-free and high-quality writing and editing experience.
+Browse the sections above or use the site's search. Within each guide, follow related links to explore connected topics.
 
-Link: [https://ia.net/writer](https://ia.net/writer)
-
-### Text editors (free or paid)
-
-You can use any text editor capable of opening and editing Markdown files. 
-
----
-## Adding new pages
-
-You can add more pages to your website by adding more Markdown files to the `content/` folder. Take a look at [[Example doc 01]] to learn more.
-
+> Start with a question, choose a relevant guide, and follow the connections that help you complete your task.

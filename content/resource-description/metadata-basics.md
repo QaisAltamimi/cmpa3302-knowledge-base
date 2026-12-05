@@ -1,5 +1,6 @@
 ---
 title: Metadata Basics
+date: 2026-12-05
 ---
 # Metadata Basics
 

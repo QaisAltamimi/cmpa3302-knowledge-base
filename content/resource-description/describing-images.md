@@ -1,5 +1,6 @@
 ---
 title: Describing Images
+date: 2026-12-05
 ---
 # Describing Images
 

@@ -1,5 +1,6 @@
 ---
 title: Descriptive Titles
+date: 2026-12-05
 ---
 # Descriptive Titles
 

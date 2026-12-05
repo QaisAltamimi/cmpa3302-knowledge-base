@@ -1,5 +1,6 @@
 ---
 title: Tags and Keywords
+date: 2026-12-05
 ---
 # Tags and Keywords
 
