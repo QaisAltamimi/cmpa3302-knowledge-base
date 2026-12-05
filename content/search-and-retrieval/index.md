@@ -1,64 +1,45 @@
 ---
-title: Testing Findability
+title: Search and Retrieval
 date: 2026-12-05
 ---
 
-# Testing Findability
+# Search and Retrieval
 
-## Check Whether Readers Can Find Answers
+## About This Section
 
-Findability is how easily people can locate the information they need. A website may contain accurate content but still make readers struggle with unclear labels, missing links, or confusing page titles.
+Organizing information is useful when readers can find and use it. Search and retrieval connect the collection's structure, descriptions, and links with readers' tasks.
 
-The Discipline of Organizing connects organizing systems with the interactions they support. The following practical test examines whether this knowledge base supports finding and using information.
+This section explains how searching and browsing work together, how to choose search terms, and how to design and test navigation paths.
 
-## Choose Realistic Tasks
+## Pages in This Section
 
-Start with a small set of tasks that reflect readers' goals.
+1. [[search-and-retrieval/searching-and-browsing|Searching and Browsing]] — Compare keyword searching with exploring categories and links.
+2. [[search-and-retrieval/choosing-search-terms|Choosing Search Terms]] — Identify useful concepts and adjust words after reviewing results.
+3. [[search-and-retrieval/designing-navigation-paths|Designing Navigation Paths]] — Connect the homepage, section overviews, and individual guides.
+4. [[search-and-retrieval/testing-findability|Testing Findability]] — Use realistic tasks to discover problems and improve access.
 
-| Task | Possible destination | What to observe |
-| --- | --- | --- |
-| Learn what metadata means | Metadata Basics | Can the reader identify the right section? |
-| Describe a stadium photograph | Describing Images | Does the page answer the task? |
-| Choose useful subject words | Tags and Keywords | Can the reader find a related guide? |
-| Check where a resource came from | Recording Source Information | Is the title understandable? |
+## A Practical Starting Point
 
-These destinations are examples. A reader may follow another successful route or find useful information on more than one page.
+Imagine a reader who needs to describe a soccer photograph. They might search for “image description” or browse the Resource Description and Metadata section.
 
-## Observe Without Giving Directions
+Both routes should lead to useful guidance. Related links can then connect the reader with keywords, descriptive titles, and quality checks.
 
-Ask someone to begin at the homepage and attempt a task. Explain the goal without naming the page they should open.
+## Try These Tasks
 
-Watch their choices and ask them to explain what they expect a link to contain. Avoid directing them while they are trying to find the answer.
+- Find a definition of metadata.
+- Locate guidance for describing visible details in a photograph.
+- Find advice about choosing subject terms.
+- Locate the source information for an external resource.
 
-Record:
+Check whether each task can be completed through the published site. Record confusing labels or missing connections, then make focused improvements.
 
-- Whether they found useful information.
-- Where they hesitated or went backward.
-- Which labels caused confusion.
-- Whether any links failed.
-- Whether they needed help.
+## Related Categories
 
-If testing alone, follow the same tasks and record problems. Treat this as a preliminary check because familiarity with the site can hide difficulties.
+- [[organization-basics/index|Information Organization Basics]] connects organization with user needs and interactions.
+- [[collecting-information/index|Collecting Information]] explains how resources are selected, evaluated, and maintained.
+- [[categories-and-classification/index|Categories and Classification]] explains the groups used for browsing.
+- [[resource-description/index|Resource Description and Metadata]] explains how clear titles and descriptions support discovery.
 
-## Turn Observations into Improvements
+## Navigation
 
-Suppose a reader opens several sections before finding a guide about image descriptions. Consider whether the category introduction or page label needs clarification.
-
-Make a focused change, then repeat the affected task. Keep a brief record of the problem, the change, and what happened afterward.
-
-Do not report a successful test unless it was actually completed.
-
-> Practical reminder: A working link matters most when it helps a reader reach a useful answer.
-
-## Related Pages
-
-- [[search-and-retrieval/designing-navigation-paths|Designing Navigation Paths]]
-- [[search-and-retrieval/choosing-search-terms|Choosing Search Terms]]
-- [[organization-basics/user-needs-and-interactions|User Needs and Interactions]]
-- [[search-and-retrieval/index|Search and Retrieval]]
-
-## Source
-
-Glushko, R. J. (Ed.). The Discipline of Organizing: 4th Professional Edition. “The Concept of Interactions.”
-
-https://berkeley.pressbooks.pub/tdo4p/chapter/the-concept-of-interactions/
+Return to the [knowledge base homepage](../index.md).
