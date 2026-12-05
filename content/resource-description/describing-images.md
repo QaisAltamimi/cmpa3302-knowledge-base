@@ -34,4 +34,6 @@ Record image credits and permission information separately from the visual descr
 
 After publishing, confirm that the image loads, its caption is readable, and its alternative text communicates its purpose. These checks belong in the broader review described in [[resource-description/metadata-quality|Metadata Quality]].
 
-![[jordan-fans-soccer-stadium.jpeg]]View from the stands of a soccer stadium, showing the pitch, crowded seating, and spectators holding Jordanian flags. This image demonstrates how a written description adds context to a photograph.
+![Spectators holding Jordanian flags in stadium stands beside the soccer pitch](../assets/jordan-fans-soccer-stadium.jpeg)
+
+View from the stands of a soccer stadium, showing the pitch, crowded seating, and spectators holding Jordanian flags. This image demonstrates how a written description adds context to a photograph.

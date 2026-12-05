@@ -129,6 +129,20 @@ Cited in:
 
 - [[search-and-retrieval/choosing-search-terms|Choosing Search Terms]]
 
+## Wikipedia Pages Examined
+
+Wikipedia contributors. (n.d.). Jordan national football team.
+
+https://en.wikipedia.org/wiki/Jordan_national_football_team
+
+Wikipedia contributors. (n.d.). Category: Asian national association football teams.
+
+https://en.wikipedia.org/wiki/Category:Asian_national_association_football_teams
+
+Examined in:
+
+- [[org-system-analysis|Wikipedia Organizing System Analysis]]
+
 ## Navigation
 
 Return to the [knowledge base homepage](index.md).
